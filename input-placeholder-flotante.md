@@ -51,3 +51,19 @@ Bootstrap 5 incluye una clase especial llamada `form-floating` que permite crear
   <label for="mensajeInput">Mensaje</label>
 </div>
 ```
+
+
+### Select 
+
+```html
+<div class="form-floating">
+  <select class="form-select" id="paisSelect" aria-label="Selecciona tu país">
+    <option selected>Selecciona un país</option>
+    <option value="mx">México</option>
+    <option value="ar">Argentina</option>
+    <option value="co">Colombia</option>
+    <option value="es">España</option>
+  </select>
+  <label for="paisSelect">País</label>
+</div>
+```
